@@ -1,0 +1,59 @@
+160000 commit caaa3f1eb20bab7ef838c6aea35db2397e8f3f07	Telegram/lib_ui
+
+160000 commit 562381f7537c60a2bec7b0fea37bdb14392bfbf3	Telegram/lib_ui
+
+160000 commit 05b6b3e5027fad571e9145f9829ed7311902f04b	Telegram/lib_ui
+
+commit 4e4bcf584ad92234cecfeb5cc1735604845b6815
+Author: Ilya Fedin <fedin-ilja2010@ya.ru>
+Date:   Tue Nov 24 17:45:58 2026 +0400
+
+    Use system font by default on Windows without font smoothing
+
+diff --git a/ui/style/style_core_font.cpp b/ui/style/style_core_font.cpp
+index 66b322a..747532c 100644
+--- a/ui/style/style_core_font.cpp
++++ b/ui/style/style_core_font.cpp
+@@ -23,6 +23,10 @@
+ #include <glib.h>
+ #endif // __has_include(<glib.h>)
+ 
++#ifdef Q_OS_WIN
++#include <windows.h>
++#endif // Q_OS_WIN
++
+ void style_InitFontsResource() {
+ #ifdef Q_OS_MACOS // Use resources from the .app bundle on macOS.
+ 
+@@ -160,6 +164,19 @@ bool LoadCustomFont(const QString &filePath) {
+ 	return family;
+ }
+ 
++[[nodiscard]] bool FontSmoothingDisabled() {
++#ifdef Q_OS_WIN
++	static const auto result = [] {
++		BOOL enabled = TRUE;
++		SystemParametersInfo(SPI_GETFONTSMOOTHING, 0, &enabled, 0);
++		return !enabled;
++	}();
++	return result;
++#else // Q_OS_WIN
++	return false;
++#endif // Q_OS_WIN
++}
++
+ struct Metrics {
+ 	int pixelSize = 0;
+ 	float64 ascent = 0.;
+@@ -310,7 +327,10 @@ struct Metrics {
+ 	auto font = QFont(QFont().family());
+ 
+ 	const auto monospace = (flags & FontFlag::Monospace) != 0;
+-	const auto system = !monospace && (family == SystemFontTag());
++	// Open Sans has no horizontal hints for rendering without smoothing
++	const auto system = !monospace
++		&& ((family == SystemFontTag())
++			|| (family.isEmpty() && FontSmoothingDisabled()));
+ 	const auto overriden = !monospace && !system && !family.isEmpty();
+ 	if (monospace) {
+ 		font.setFamily(MonospaceFont());

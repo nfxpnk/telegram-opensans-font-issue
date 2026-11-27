@@ -1,0 +1,381 @@
+{
+  "old": {
+    "tag": "v7.3.5",
+    "commit": "3a2a9a34e833d3243a13787215b8a7cdcf5dc3c3",
+    "lib_ui": "c3f7343fdf16d212fcb31962bf267970481e00fc",
+    "patches": "a59fc82462fb2987e9f0ee1498e2db694410ae81",
+    "submodules": {
+      "Telegram/ThirdParty/GSL": "87f9d768866548b5b86e72be66c60c5abd4d9b37",
+      "Telegram/ThirdParty/MicroTeX": "61aaa7cc354de91d5898ffb0b2a6c62628d9a76f",
+      "Telegram/ThirdParty/QR": "720f62bddb7226106071d4728c292cb1df519ceb",
+      "Telegram/ThirdParty/TooManyCooks": "b86af81982860c96295a7e95e4c60cb335615cef",
+      "Telegram/ThirdParty/cld3": "b48dc46512566f5a2d41118c8c1116c4f96dc661",
+      "Telegram/ThirdParty/cmark-gfm": "d7d4a24a9ebfa7581994ea6df0297662bfeaf413",
+      "Telegram/ThirdParty/expected": "292eff8bd8ee230a7df1d6a1c00c4ea0eb2f0362",
+      "Telegram/ThirdParty/fcitx5-qt": "0285a5d18367d8f3af80dab7e4819d5555982340",
+      "Telegram/ThirdParty/hime": "9b3e6f9ab59d1fe4d9de73d3bf0fed7789f921c5",
+      "Telegram/ThirdParty/hunspell": "a698d8b53cab3507d1d619d5fa08a88777abe50b",
+      "Telegram/ThirdParty/kcoreaddons": "fd84da51b554eac25e35b1e3f373edaab3029b15",
+      "Telegram/ThirdParty/kimageformats": "df82311a1081e576c4ac020204578bb8a81b21ec",
+      "Telegram/ThirdParty/libcbor": "170bee2b82cdb7b2ed25af301f62cb6efdd40ec1",
+      "Telegram/ThirdParty/libfido2": "b974e7cf2ee7392134cc12c08b76a068cf250dd8",
+      "Telegram/ThirdParty/libprisma": "94640c63c20eacdf70e37e23198d9ab53c802ebd",
+      "Telegram/ThirdParty/lz4": "5ff839680134437dbf4678f3d0c7b371d84f4964",
+      "Telegram/ThirdParty/nimf": "498ec7ffab3ac140c2469638a14451788f03e798",
+      "Telegram/ThirdParty/range-v3": "5ba39112d2eafbb3c851a16a537f29b445022998",
+      "Telegram/ThirdParty/tgcalls": "1c236c09f8d8569fead14bd68000618a52051225",
+      "Telegram/ThirdParty/xdg-desktop-portal": "23a76c392170dbbd26230f85ef56c3a57e52b857",
+      "Telegram/ThirdParty/xxHash": "c87183a77d67f7d37e3d2d1b7eaac5e7c695e4f0",
+      "Telegram/ThirdParty/zxcvbn": "ab51000506afc1a450557a3608646bc04ba951fa",
+      "Telegram/codegen": "dbd1d53137cd581cfdbeebe93bcaf54abf55ec74",
+      "Telegram/lib_base": "42a0e5dd634e638de7115e5a4cfcdd72786853a3",
+      "Telegram/lib_crl": "de724667d7bdfbf906f78fc405af1ee9f7723d49",
+      "Telegram/lib_lottie": "fbb922c30b7c30ba17ad5fd4fcb989eadd620062",
+      "Telegram/lib_qr": "6fdf60461444ba150e13ac36009c0ffce72c4c83",
+      "Telegram/lib_rpl": "c57cccffb01d85570decd7fccb88419c9a682e63",
+      "Telegram/lib_spellcheck": "fead72a64838bd63d07ad12cd54bd39d3a918d8b",
+      "Telegram/lib_storage": "ccdc72548a5065b5991b4e06e610d76bc4f6023e",
+      "Telegram/lib_tl": "29746d31247c915a9ec870241399a9d103c39f87",
+      "Telegram/lib_translate": "b23983df9dd87b6993afdcefb48daf890beb545e",
+      "Telegram/lib_ui": "c3f7343fdf16d212fcb31962bf267970481e00fc",
+      "Telegram/lib_webrtc": "a22c87ddb80ebf6235b3c139448be6f364908a20",
+      "Telegram/lib_webview": "c48c5f69df0021f41072992fde0e888688e27d16",
+      "cmake": "7ceca3019b4750d7a5acb2de0faffd523ee14095"
+    },
+    "fonts": [
+      {
+        "file": "fonts/old/OpenSans-Regular.ttf",
+        "bytes": 215152,
+        "sha256": "937353fd9cadf5b72ffde38b4a45907c9649a30528ac15af51684a725dd681b4",
+        "names": {
+          "0": "Digitized data copyright © 2010-2011, Google Corporation.",
+          "1": "Open Sans",
+          "2": "Regular",
+          "5": "Version 1.10",
+          "7": "Open Sans is a trademark of Google and may be registered in certain jurisdictions.",
+          "8": "Ascender Corporation",
+          "11": "http://www.ascendercorp.com/",
+          "13": "Licensed under the Apache License, Version 2.0",
+          "14": "http://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "unitsPerEm": 2048,
+        "hheaAscDescGap": [
+          2189,
+          -600,
+          0
+        ],
+        "weight": 400,
+        "gasp": [
+          [
+            8,
+            10
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            65535,
+            15
+          ]
+        ]
+      },
+      {
+        "file": "fonts/old/OpenSans-SemiBold.ttf",
+        "bytes": 219096,
+        "sha256": "974e2260bc5709e097bcf1b058771ca8884b9809b369264f476e08a8da037d25",
+        "names": {
+          "0": "Digitized data copyright © 2011, Google Corporation.",
+          "1": "Open Sans Semibold",
+          "2": "Regular",
+          "5": "Version 1.10",
+          "7": "Open Sans is a trademark of Google and may be registered in certain jurisdictions.",
+          "8": "Ascender Corporation",
+          "11": "http://www.ascendercorp.com/",
+          "13": "Licensed under the Apache License, Version 2.0",
+          "14": "http://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "unitsPerEm": 2048,
+        "hheaAscDescGap": [
+          2189,
+          -600,
+          0
+        ],
+        "weight": 600,
+        "gasp": [
+          [
+            8,
+            10
+          ],
+          [
+            65535,
+            15
+          ]
+        ]
+      },
+      {
+        "file": "fonts/old/OpenSans-Italic.ttf",
+        "bytes": 210748,
+        "sha256": "1207b0474e4a02f8c0e394c0a46bc6000b85467ea086999cdc1cd69e6c3df1e1",
+        "names": {
+          "0": "Digitized data copyright © 2010-2011, Google Corporation.",
+          "1": "Open Sans",
+          "2": "Italic",
+          "5": "Version 1.10",
+          "7": "Open Sans is a trademark of Google and may be registered in certain jurisdictions.",
+          "8": "Ascender Corporation",
+          "11": "http://www.ascendercorp.com/",
+          "13": "Licensed under the Apache License, Version 2.0",
+          "14": "http://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "unitsPerEm": 2048,
+        "hheaAscDescGap": [
+          2189,
+          -600,
+          0
+        ],
+        "weight": 400,
+        "gasp": [
+          [
+            8,
+            10
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            65535,
+            15
+          ]
+        ]
+      },
+      {
+        "file": "fonts/old/OpenSans-SemiBoldItalic.ttf",
+        "bytes": 210664,
+        "sha256": "7b1f2bba5b751f412118a5baeeadaddd334d2af59d62b1da2542e3c314b4d24b",
+        "names": {
+          "0": "Digitized data copyright © 2010-2011, Google Corporation.",
+          "1": "Open Sans Semibold",
+          "2": "Italic",
+          "5": "Version 1.10",
+          "7": "Open Sans is a trademark of Google and may be registered in certain jurisdictions.",
+          "8": "Ascender Corporation",
+          "11": "http://www.ascendercorp.com/",
+          "13": "Licensed under the Apache License, Version 2.0",
+          "14": "http://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "unitsPerEm": 2048,
+        "hheaAscDescGap": [
+          2189,
+          -600,
+          0
+        ],
+        "weight": 600,
+        "gasp": [
+          [
+            8,
+            10
+          ],
+          [
+            65535,
+            15
+          ]
+        ]
+      }
+    ]
+  },
+  "new": {
+    "tag": "v7.4.7",
+    "commit": "85d55638476185e9af32aac888371ef9da06cfb9",
+    "lib_ui": "b635328ff739f38c495601b5fc5e03688210143d",
+    "patches": "b6ab1d68dcb0ddff1f03628c110efc24db123c87",
+    "submodules": {
+      "Telegram/ThirdParty/GSL": "87f9d768866548b5b86e72be66c60c5abd4d9b37",
+      "Telegram/ThirdParty/MicroTeX": "6d0b5c8e26d7958fe15a422a2a76005d9d99225b",
+      "Telegram/ThirdParty/QR": "720f62bddb7226106071d4728c292cb1df519ceb",
+      "Telegram/ThirdParty/TooManyCooks": "b86af81982860c96295a7e95e4c60cb335615cef",
+      "Telegram/ThirdParty/cld3": "b48dc46512566f5a2d41118c8c1116c4f96dc661",
+      "Telegram/ThirdParty/cmark-gfm": "d7d4a24a9ebfa7581994ea6df0297662bfeaf413",
+      "Telegram/ThirdParty/expected": "292eff8bd8ee230a7df1d6a1c00c4ea0eb2f0362",
+      "Telegram/ThirdParty/fcitx5-qt": "0285a5d18367d8f3af80dab7e4819d5555982340",
+      "Telegram/ThirdParty/hime": "9b3e6f9ab59d1fe4d9de73d3bf0fed7789f921c5",
+      "Telegram/ThirdParty/hunspell": "a698d8b53cab3507d1d619d5fa08a88777abe50b",
+      "Telegram/ThirdParty/kcoreaddons": "19b95cd96ca7d81e392661b463dbf55b3c7a9e79",
+      "Telegram/ThirdParty/kimageformats": "f68108cfa85fdfeb769716ee237afc39f2f1be3b",
+      "Telegram/ThirdParty/libcbor": "170bee2b82cdb7b2ed25af301f62cb6efdd40ec1",
+      "Telegram/ThirdParty/libfido2": "b974e7cf2ee7392134cc12c08b76a068cf250dd8",
+      "Telegram/ThirdParty/libprisma": "94640c63c20eacdf70e37e23198d9ab53c802ebd",
+      "Telegram/ThirdParty/lz4": "5ff839680134437dbf4678f3d0c7b371d84f4964",
+      "Telegram/ThirdParty/nimf": "498ec7ffab3ac140c2469638a14451788f03e798",
+      "Telegram/ThirdParty/nova-safe": "a0d05eaabffd719627c9e7304604d60af04acb32",
+      "Telegram/ThirdParty/range-v3": "5ba39112d2eafbb3c851a16a537f29b445022998",
+      "Telegram/ThirdParty/tgcalls": "f0bffbb7ba91a4b95136f9bd9354d3eae9226b7a",
+      "Telegram/ThirdParty/twidget": "949af67bde68476b57759fb3defd3ff9a6827bcd",
+      "Telegram/ThirdParty/widget-sandbox": "e0b6a039729b2cdd2fc8a12aa013d9c367801c79",
+      "Telegram/ThirdParty/xdg-desktop-portal": "23a76c392170dbbd26230f85ef56c3a57e52b857",
+      "Telegram/ThirdParty/xxHash": "c87183a77d67f7d37e3d2d1b7eaac5e7c695e4f0",
+      "Telegram/ThirdParty/zxcvbn": "ab51000506afc1a450557a3608646bc04ba951fa",
+      "Telegram/codegen": "0696d380eceb19c64faeb3948f958c6bad655d04",
+      "Telegram/lib_base": "d3701cfd730f5463e441ec5bdc9ab78d0f0a6ef9",
+      "Telegram/lib_crl": "de724667d7bdfbf906f78fc405af1ee9f7723d49",
+      "Telegram/lib_lottie": "4b1e7c89e79aaae3ffd010acbf93d40cb38b067f",
+      "Telegram/lib_qr": "6fdf60461444ba150e13ac36009c0ffce72c4c83",
+      "Telegram/lib_rpl": "11b92f816e99bbe085641a61a6db917e49bdd22c",
+      "Telegram/lib_spellcheck": "05f135f23546fc0ffa9453e39782463a3607c2b2",
+      "Telegram/lib_storage": "2711d80b90b662434be744017313ef3b9377f8b2",
+      "Telegram/lib_tl": "29746d31247c915a9ec870241399a9d103c39f87",
+      "Telegram/lib_translate": "b23983df9dd87b6993afdcefb48daf890beb545e",
+      "Telegram/lib_ui": "b635328ff739f38c495601b5fc5e03688210143d",
+      "Telegram/lib_webrtc": "a22c87ddb80ebf6235b3c139448be6f364908a20",
+      "Telegram/lib_webview": "ca76a520777531bdb1c935fcc3e1fb469b54b0ed",
+      "cmake": "58ed1ba6c41f8ecd5965b130e3ba0eb4f1eb7fb9"
+    },
+    "fonts": [
+      {
+        "file": "fonts/new/OpenSans-Regular.ttf",
+        "bytes": 136424,
+        "sha256": "5ec42afe823c0b4c3872c8f6f675928582d2ad3ca5ee9c6c3f80f3a7b1102a4a",
+        "names": {
+          "0": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
+          "1": "Open Sans",
+          "2": "Regular",
+          "5": "Version 3.003",
+          "7": "Open Sans is a trademark of Google and may be registered in certain jurisdictions.",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "11": "https://fonts.google.com/specimen/Open+Sans",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "unitsPerEm": 2048,
+        "hheaAscDescGap": [
+          2189,
+          -600,
+          0
+        ],
+        "weight": 400,
+        "gasp": [
+          [
+            8,
+            10
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            65535,
+            15
+          ]
+        ]
+      },
+      {
+        "file": "fonts/new/OpenSans-SemiBold.ttf",
+        "bytes": 136316,
+        "sha256": "4483efa5503ad0edc81eab9e9f7550f057c03bcccf54c155a98641f14016df9e",
+        "names": {
+          "0": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
+          "1": "Open Sans SemiBold",
+          "2": "Regular",
+          "5": "Version 3.003",
+          "7": "Open Sans is a trademark of Google and may be registered in certain jurisdictions.",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "11": "https://fonts.google.com/specimen/Open+Sans",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "unitsPerEm": 2048,
+        "hheaAscDescGap": [
+          2189,
+          -600,
+          0
+        ],
+        "weight": 600,
+        "gasp": [
+          [
+            8,
+            10
+          ],
+          [
+            65535,
+            15
+          ]
+        ]
+      },
+      {
+        "file": "fonts/new/OpenSans-Italic.ttf",
+        "bytes": 144276,
+        "sha256": "e64b5b33a6f78660e5b34018ecb46eca1c795263051c3c464c6285de7322a244",
+        "names": {
+          "0": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
+          "1": "Open Sans",
+          "2": "Italic",
+          "5": "Version 3.003",
+          "7": "Open Sans is a trademark of Google and may be registered in certain jurisdictions.",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "11": "https://fonts.google.com/specimen/Open+Sans",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "unitsPerEm": 2048,
+        "hheaAscDescGap": [
+          2189,
+          -600,
+          0
+        ],
+        "weight": 400,
+        "gasp": [
+          [
+            8,
+            10
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            65535,
+            15
+          ]
+        ]
+      },
+      {
+        "file": "fonts/new/OpenSans-SemiBoldItalic.ttf",
+        "bytes": 144376,
+        "sha256": "01a9f2411054390e0073de45e6ce1efd281b750d4b79efedbb626813bd6fca33",
+        "names": {
+          "0": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
+          "1": "Open Sans SemiBold",
+          "2": "Italic",
+          "5": "Version 3.003",
+          "7": "Open Sans is a trademark of Google and may be registered in certain jurisdictions.",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "11": "https://fonts.google.com/specimen/Open+Sans",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "unitsPerEm": 2048,
+        "hheaAscDescGap": [
+          2189,
+          -600,
+          0
+        ],
+        "weight": 600,
+        "gasp": [
+          [
+            8,
+            10
+          ],
+          [
+            65535,
+            15
+          ]
+        ]
+      }
+    ]
+  }
+}
