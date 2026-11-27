@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Telegram · Text rendering lab</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><span class="eyebrow">TELEGRAM DESKTOP / WINDOWS</span><h1>Text rendering lab</h1><p>Separate font changes from rendering changes. Inspect the evidence, one variable at a time.</p></header>
+<section class="toolbar" aria-label="Experiment settings">
+<label>Theme<select id="theme"><option value="light">Light</option><option value="dark">Dark</option></select></label>
+<label>Shared font file<select id="same"><option value="version">Each version’s original</option><option value="old">Both use 7.3.5 file</option><option value="new">Both use 7.4.7 file</option></select></label>
+<label class="check"><input type="checkbox" id="sync" checked> Synchronize controls</label>
+</section>
+<p id="mode-note" class="notice" role="status"></p>
+<div id="environment" class="environment"></div>
+<section class="comparison" id="panels" aria-label="Equal-width comparison"></section>
+<details><summary>What this comparison can establish</summary><p>This comparison uses original bundled font files through the same Chrome pipeline. It does not reproduce Qt or switch between GDI and DirectWrite. Using the same font file and matching settings in both panels isolates a browser control.</p><p>Source baseline: 13 px style size, normal weight. Qt line spacing comes from runtime font metrics; browser “normal” is explicitly an approximation. Windows smoothing, display DPI and application settings affect native results. See <a href="README.md">README</a> and <a href="references/manifest.json">font provenance</a>.</p></details>
+</main><script src="script.js"></script></body></html>
